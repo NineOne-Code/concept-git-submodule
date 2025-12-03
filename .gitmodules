@@ -1,0 +1,7 @@
+
+[submodule "main-app/shared-lib/qr_code_tools"]
+	path = main-app/shared-lib/qr_code_tools
+	url = https://github.com/NineOne-Code/qr_code_tools.git
+[submodule "main-app/shared-lib/flutter_html"]
+	path = main-app/shared-lib/flutter_html
+	url = https://github.com/NineOne-Code/flutter_html.git
